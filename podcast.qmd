@@ -1,0 +1,9 @@
+---
+title: "Podcast"
+---
+
+::: {style="display:flex; justify-content:center; margin:2rem 0;"}
+<iframe width="800" height="450" src="https://www.youtube.com/embed/KYIm1pLtCAY" title="YouTube video player" frameborder="0" allowfullscreen>
+
+</iframe>
+:::

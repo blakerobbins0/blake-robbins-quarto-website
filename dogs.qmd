@@ -1,0 +1,29 @@
+---
+title: "Teddy"
+---
+
+<!-- Row 1: puppy and KC Munsters logo -->
+
+::: {style="display:flex; gap:1rem; margin-bottom:1rem;"}
+<img src="IMG_0124.JPG" style="width:50%; border-radius:8px; object-fit:cover;"/> <img src="KC Logo.PNG" style="width:50%; border-radius:8px; object-fit:cover;"/>
+:::
+
+Kennedy's Loyal and True "Teddy"" is a one-year-old Small Munsterlander from Stillwater, OK. He is out of Kennedy Cansler Munsterlanders and is owned by Blake Robbins.
+
+<!-- Row 2: duck hunts -->
+
+::: {style="display:flex; gap:1rem; margin-bottom:1rem;"}
+<img src="IMG_4811.jpeg" style="width:33%; border-radius:8px; object-fit:cover;"/> <img src="IMG_0069.jpeg" style="width:33%; border-radius:8px; object-fit:cover;"/> <img src="Truck Pic.jpeg" style="width:33%; border-radius:8px; object-fit:cover;"/>
+:::
+
+Teddy had a great first season hunting with his owner. He loves to swim and is on his way to becoming an outstanding retriever.
+
+<!-- Row 3: group photos -->
+
+::: {style="display:flex; gap:1rem; margin-bottom:1rem;"}
+<img src="IMG_3822.JPG" style="width:33%; border-radius:8px; object-fit:cover;"/> <img src="IMG_7078.jpg" style="width:33%; border-radius:8px; object-fit:cover;"/> <img src="IMG_0459.jpg" style="width:33%; border-radius:8px; object-fit:cover;"/>
+:::
+
+Teddy had the opportunity to hunt in Oklahoma, Texas, Iowa, and Indiana this year. He learned a lot working with older dogs and is a strong pointer.
+
+Teddy aslo completed the North American Versatile Hunting Dog Natural Ability Test. Teddy recieved a Prize 1, scoring a 112, the maximum score. We are very excited to see what the future holds for Teddy!
